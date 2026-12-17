@@ -736,7 +736,125 @@ html body #intro .bio p.position,html body #network .steps p,html body #focusTex
 #barV .mini svg,#dock #core svg{display:block;transform:none!important;animation:none!important}
 #barV .mini svg{width:98%;height:98%}
 #dock #core svg{width:69%;height:69%}
-</style><nav id=top><a href=index.html aria-label="Mustakim Mamun home"><svg width="68" height="44" viewBox="0 0 68 44"><path d="M4 38V7L18 26 32 7V38M36 38V7L50 26 64 7V38" stroke="currentColor" fill="none" stroke-width="6"/><circle cx="34" cy="37" r="5" fill="#00b388"/></svg></a><div class=links id=pages><a href="index.html">Home</a><a href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="experience.html">Experience</a><a href="journey.html">Across Borders</a><a href="cv.html">CV</a><a href="studio.html">Brush & Graphite</a><a href="contact.html">Contact</a></div><button id=toggle aria-controls=pages aria-expanded=false>☰ Menu</button><button id=theme class=pill>☾ Dark</button><button id=motion aria-label="Pause motion" title="Pause motion">Ⅱ</button><div id=progress></div></nav><section id=research><small>01 / FEATURE　 ·　 DC07　 ·　 NAMES Lab</small><h2>What makes a good<br><em>protein source?</em></h2><p>Two feeds can contain the same amount of protein yet supply different amounts of usable amino acids. My PhD at KU Leuven explores which alternative ingredients can replace conventional protein crops in broiler diets.</p>
+</style><style>@media(min-width:761px){#top{height:124px!important}#barV.combo{top:29px;bottom:auto;width:380px;height:66px}#barV.combo button{top:0;width:98px;height:98px;flex:none;border-radius:50%;box-shadow:0 0 0 3px #68eccc,0 0 0 6px white,0 5px 16px #04294e42;background:linear-gradient(145deg,#102843,#054551);font-size:14px;gap:0;line-height:18px;padding-bottom:7px}#barV.combo .mini{width:72px;height:72px;background:none;box-shadow:none}#barV.combo button .mini{position:absolute;top:3px;left:15px;width:68px;height:68px}#barV.combo button .arc{position:absolute;inset:0;width:98px;height:98px;pointer-events:none;overflow:visible}
+#barV.combo{border-radius:44px;border:3px solid transparent;background:linear-gradient(95deg,#112541,#00575d,#112541) padding-box,linear-gradient(110deg,#5ffad2,#39b6ff,#bd8dff,#ff829c,#ffce57,#5ffad2) border-box;background-size:100% 100%,200% 100%;box-shadow:0 6px 12px #11224128}
+#barV.combo button{z-index:2;transition:scale .2s}
+#barV.combo button:before,#barV.combo button:after{position:absolute;top:37px;font:700 23px/1 Arial;color:#85ffde;pointer-events:none}
+#barV.combo button:before{content:'››';left:-25px}
+#barV.combo button:after{content:'‹‹';right:-25px}
+#barV.combo a{height:54px;width:25%;border-radius:30px;transition:background .2s,translate .2s}
+#barV.combo a:hover,#barV.combo a:focus-visible{background:#ffffff18;translate:0 -2px}
+#barV.combo button:hover,#barV.combo button:focus-visible{scale:1.07}
+#barV.combo button:active{scale:.95}
+#barV .mini svg{animation:none!important}
+#resume{height:calc(100dvh - 158px)}
+body{padding-bottom:0}
+html{scroll-padding-top:126px}
+@media(prefers-reduced-motion:no-preference){
+html:not(.still) #barV.combo{animation:aurora 3.2s linear infinite}
+html:not(.still) #barV.combo button{animation:halo 1.6s ease-in-out infinite}
+html:not(.still) #barV.combo button:before{animation:inward 1.6s ease-in-out infinite}
+html:not(.still) #barV.combo button:after{animation:inwardR 1.6s ease-in-out infinite}
+}
+@keyframes aurora{to{background-position:0 0,200% 0}}
+@keyframes inward{0%,100%{opacity:.42;translate:-5px 0}50%{opacity:1;translate:6px 0}}
+@keyframes inwardR{0%,100%{opacity:.42;translate:5px 0}50%{opacity:1;translate:-6px 0}}
+@keyframes halo{0%,100%{box-shadow:0 0 0 3px #68eccc,0 0 0 5px #43ffce33,0 0 10px #43ffce6b}50%{box-shadow:0 0 0 3px #9effeb,0 0 0 9px #43ffce2b,0 0 22px #29e0bd}}
+}
+@media(max-width:760px){#barV .arc{display:none}}
+@media(min-width:761px){#barV .mobileCaption{display:none}}
+</style><style>
+body #edgeTab{border:2px solid transparent;border-right:0;background:linear-gradient(170deg,#102441,#065961) padding-box,linear-gradient(0deg,#5ffad2,#39b6ff,#bd8dff,#ff829c,#ffce57,#5ffad2) border-box;background-size:100% 100%,100% 200%;color:white;box-shadow:-3px 0 12px #00bdab33;transition:width .22s}
+#edgeTab svg{color:#90ffe1;overflow:visible}
+#edgeTab svg path{stroke:currentColor}
+#edgeTab:focus-visible{outline:3px solid #ffbc50;outline-offset:3px}
+@media(hover:hover){body #edgeTab:hover{width:48px}}
+@media(prefers-reduced-motion:no-preference){
+html:not(.still) body #edgeTab{animation:edgeLight 3.2s linear infinite,edgePulse 1.6s ease-in-out infinite}
+html:not(.still) #edgeTab svg{animation:edgeArrow 1.6s ease-in-out infinite}
+html:not(.still) #edgeTab i{animation:edgeDots 1.6s ease-in-out infinite}
+}
+@keyframes edgeLight{to{background-position:0 0,0 200%}}
+@keyframes edgePulse{50%{box-shadow:-3px 0 18px #00c8ac75,0 0 0 3px #61eac433}}
+@keyframes edgeArrow{0%,100%{translate:3px 0;opacity:.5}50%{translate:-3px 0;opacity:1}}
+@keyframes edgeDots{0%,100%{opacity:.75}50%{filter:drop-shadow(0 0 3px #8afee8);opacity:1}}
+@media(min-width:761px) and (max-width:1070px){#barV.combo{width:365px}#barV.combo button:before{left:-23px}#barV.combo button:after{right:-23px}#top #mobileName{display:none}#top #theme{margin-left:auto}}
+</style><style>
+body{--copy:clamp(16px,1.15vw,18px);--heading:clamp(33px,3vw,48px);--sub:clamp(21px,1.55vw,26px);--minor:15px}
+body :is(section,#intro) p,body #focusText div span,body .career article,body .dcNote,body .foldBody article,body #network .steps p{font-size:var(--copy)!important;line-height:1.55!important}
+body section h2{font-size:var(--heading)!important;line-height:1.16!important;letter-spacing:-.035em!important}
+body section h3,body .highlights strong{font-size:var(--sub)!important;line-height:1.25!important}
+body section h4{font-size:calc(var(--copy) + 2px)!important;line-height:1.3!important}
+body section small,body section article em,body section time{font-size:var(--minor)!important;line-height:1.45!important}
+body #intro h1{font-size:clamp(32px,3vw,44px)!important}
+body #contact h1{font-size:clamp(38px,4vw,62px)!important}
+body :is(#intro,section) p{margin-block:10px}
+@media(max-width:760px){
+body{--copy:16px;--heading:clamp(25px,7vw,30px);--sub:20px;--minor:14px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body #intro h1{font-size:clamp(25px,6.9vw,29px)!important;line-height:1.18}
+body #contact h1{font-size:32px!important}
+body #intro .bio p.position{font-size:15px!important;line-height:1.48!important;margin:6px 0 9px}
+body #intro .actions button,body #intro .quick a,body #intro .affiliations a,body #intro .affiliations span{font-size:14px!important}
+body #intro .affiliations a{padding-block:8px;min-height:48px}
+body #intro .quick{margin-block:0}
+body section:not(#leuven){padding-block:28px!important}
+body section h2{margin-block:8px 16px}
+body #papers a.paper h3,body #path article h4{font-size:18px!important;line-height:1.32!important}
+body .highlights{padding-block:22px;gap:12px}
+body .highlights a,body #network .steps article{padding:18px;gap:8px}
+body #network .steps{gap:14px;margin-top:16px}
+body #network .brandline{margin:0}
+body #network .brandline h3{font-size:22px!important}
+body .focusTabs button,body .dcTabs button,body .guide,body #careerSwitch button,body #places button{font-size:14px!important;min-height:44px}
+body .career article p,body .foldBody article p,body #contact p{font-size:15px!important}
+body #barV.combo{height:62px;border-radius:32px;border:2px solid transparent;background:linear-gradient(95deg,#112541,#00575d,#112541) padding-box,linear-gradient(110deg,#5ffad2,#39b6ff,#bd8dff,#ff829c,#ffce57,#5ffad2) border-box;background-size:100% 100%,200% 100%}
+body #barV.combo button{top:-8px;font-size:15px;gap:2px}
+body #barV.combo .mini{width:53px;height:53px}
+body #barV.combo button:before,body #barV.combo button:after{position:absolute;top:31px;color:#95ffdf;font:bold 20px/1 Arial;pointer-events:none}
+body #barV.combo button:before{content:'››';left:3%}
+body #barV.combo button:after{content:'‹‹';right:3%}
+body #barV.combo a{font-size:13px;gap:2px;min-height:46px}
+body #barV.combo a svg{width:25px;height:25px}
+body #barV.combo button:active{scale:.95}
+@media(prefers-reduced-motion:no-preference){
+html:not(.still) #barV.combo{animation:mobEdge 3.2s linear infinite}
+html:not(.still) #barV.combo .mini{animation:mobGlow 1.6s ease-in-out infinite}
+html:not(.still) #barV.combo button:before{animation:mobLeft 1.6s ease-in-out infinite}
+html:not(.still) #barV.combo button:after{animation:mobRight 1.6s ease-in-out infinite}
+}
+@keyframes mobEdge{to{background-position:0 0,200% 0}}
+@keyframes mobGlow{50%{box-shadow:0 0 0 3px #a0ffeb,0 0 0 6px #43ffce4d,0 0 18px #29e0bda6}}
+@keyframes mobLeft{0%,100%{opacity:.42;translate:-4px 0}50%{opacity:1;translate:4px 0}}
+@keyframes mobRight{0%,100%{opacity:.42;translate:4px 0}50%{opacity:1;translate:-4px 0}}
+}
+</style><style>@media(min-width:761px){
+#barV.combo{width:350px}
+#barV.combo button:before,#barV.combo button:after{font-size:19px;top:39px}
+#barV.combo button:before{left:-25px}
+#barV.combo button:after{right:-25px}
+#barV.combo a{width:22%}
+}</style><style>@media(min-width:761px){
+#barV.combo{width:262.5px;justify-content:space-between;padding-inline:5px}
+#barV.combo a{width:58px;font-size:13px}
+#barV.combo button{position:absolute;left:50%;margin-left:-49px;top:50%;margin-top:-49px}
+#barV.combo button:before,#barV.combo button:after{font-size:14px;top:42px}
+#barV.combo button:before{left:-17px}
+#barV.combo button:after{right:-17px}
+@keyframes inward{0%,100%{opacity:.42;translate:-1px 0}50%{opacity:1;translate:1px 0}}
+@keyframes inwardR{0%,100%{opacity:.42;translate:1px 0}50%{opacity:1;translate:-1px 0}}
+}</style><style>@media(min-width:761px){
+#top{height:98px!important;padding-block:6px}
+#barV.combo{height:52px;top:23px}
+#barV.combo a{height:46px;gap:1px;font-size:12px}
+#barV.combo a svg{height:24px;width:24px}
+#barV.combo button{width:80px;height:80px;margin:-40px 0 0 -40px}
+#barV.combo button .arc{width:80px;height:80px}
+#barV.combo button .mini{width:56px;height:56px;left:12px;top:2px}
+#barV.combo button:before,#barV.combo button:after{top:32px;font-size:16px}
+#barV.combo button:before{left:-22px}
+#barV.combo button:after{right:-22px}
+html{scroll-padding-top:100px}
+}</style><nav id=top><a href=index.html aria-label="Mustakim Mamun home"><svg width="68" height="44" viewBox="0 0 68 44"><path d="M4 38V7L18 26 32 7V38M36 38V7L50 26 64 7V38" stroke="currentColor" fill="none" stroke-width="6"/><circle cx="34" cy="37" r="5" fill="#00b388"/></svg></a><div class=links id=pages><a href="index.html">Home</a><a href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="experience.html">Experience</a><a href="journey.html">Across Borders</a><a href="cv.html">CV</a><a href="studio.html">Brush & Graphite</a><a href="contact.html">Contact</a></div><button id=toggle aria-controls=pages aria-expanded=false>☰ Menu</button><button id=theme class=pill>☾ Dark</button><button id=motion aria-label="Pause motion" title="Pause motion">Ⅱ</button><div id=progress></div></nav><section id=research><small>01 / FEATURE　 ·　 DC07　 ·　 NAMES Lab</small><h2>What makes a good<br><em>protein source?</em></h2><p>Two feeds can contain the same amount of protein yet supply different amounts of usable amino acids. My PhD at KU Leuven explores which alternative ingredients can replace conventional protein crops in broiler diets.</p>
 <div class=guide><strong>Choose a research stage below</strong><span id=stageNum>1 of 3</span></div><div class=explorer><div class=focusTabs><button aria-pressed="true" aria-controls="focusText"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3h16M12 3v10L4 26Q3 29 7 29H25Q29 29 28 26L20 13V3M9 19h14M14 24h1M19 22h1"/></svg><span>Digestibility</span></button><button aria-pressed="false" aria-controls="focusText"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 4v24h25M9 23v-5M16 23V13M23 23v-9M8 12l8-6 7 3 6-6"/></svg><span>Growth & feed efficiency</span></button><button aria-pressed="false" aria-controls="focusText"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M15 5C3 0 0 16 8 19S14 28 22 27S33 13 26 10Z M9 10l3 3M20 14l3 2M15 20h2M27 4h1M3 25h1"/></svg><span>Gut health</span></button></div>
 <div id=focusText aria-live=polite><div><b>01　In vitro screening</b><span>How much protein breaks down during digestion? I compare ingredients under controlled laboratory conditions before selecting candidates for a feeding trial.</span></div><button id=nextStage>Next stage →</button></div></div><a class=pill href="#network">About MSCA &amp; FEATURE ↓</a> <a class=pill href="https://research.kuleuven.be/portal/en/project/3E261034">KU Leuven project ↗</a></section><section id="network" aria-labelledby="netTitle"><small>European Union　 /　 Horizon Europe</small><h2 id="netTitle">The network behind <i>my PhD</i></h2>
 <div class="steps">
@@ -873,20 +991,69 @@ dock.querySelectorAll('a').forEach(item=>{const el=item.cloneNode(true);el.repla
 bar.id='barV';bar.className='combo';
 const entry=document.createElement('button');entry.setAttribute('aria-haspopup','dialog');entry.setAttribute('aria-label','Explore all eight pages');
 entry.innerHTML='<span class="mini"><svg aria-hidden="true" viewBox="0 0 60 60"><circle cx="30" cy="30" r="23" stroke="#76e2de88" fill="none"/><g>'+colours.map((col,i)=>'<circle cx="30" cy="7" r="3" fill="'+col+'" transform="rotate('+45*i+' 30 30)"/>').join('')+'</g><path stroke="white" fill="none" stroke-width="2.8" d="M17 37V23L23 31 29 23V37M31 37V23L37 31 43 23V37"/><circle cx="30" cy="38" r="2.4" fill="#68f1ce"/></svg></span>'+(bar.className==='combo'?'Explore ↑':'Explore my world　↑');
-entry.onclick=launch.onclick;
+entry.lastChild.remove();entry.insertAdjacentHTML('beforeend','<span class="mobileCaption">Explore ↑</span><svg class="arc" viewBox="0 0 98 98" aria-hidden="true"><defs><path id="arcPath" d="M 7,49 A 42,42 0 0 0 91,49"/></defs><text fill="#94ffdf" style="font:800 14px Manrope,sans-serif;letter-spacing:1px"><textPath href="#arcPath" startOffset="50%" text-anchor="middle">Explore</textPath></text></svg>');entry.onclick=launch.onclick;
 function direct(i){const el=rail.children[i].cloneNode(true);el.append(nav.children[i].textContent);return el}
 if(bar.className==='combo')bar.append(direct(0),entry,direct(7));else bar.append(entry);
 const emblem='<svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"><path fill="#fa5669" d="M29 30C17 20 24 11 34 17C35 4 49 5 49 17C60 4 72 16 58 28Q43 19 29 30Z"/><path fill="#ff6471" d="M24 44C13 59 34 62 32 45Z"/><path stroke="#f6ffff" d="M24 36C33 18 55 18 65 34Q69 40 71 46M31 44C55 49 24 63 29 79"/><path stroke="#ffbe47" stroke-linejoin="round" d="M24 36Q16 37 11 44H31"/><circle fill="#fff" cx="39" cy="34" r="3.7"/><path fill="#0b5858" stroke="#62f5bb" d="M45 79C42 58 60 51 87 49C82 72 69 84 45 79Z"/><path stroke="#90ffcf" stroke-width="3.5" d="M39 87Q53 69 73 59"/></svg>';
 entry.querySelector('.mini').innerHTML=emblem;dock.querySelector('#core svg').outerHTML=emblem;
 const tab=document.createElement('button'),panel=document.createElement('dialog');
 tab.id='edgeTab';panel.id='edgePanel';tab.setAttribute('aria-haspopup','dialog');tab.setAttribute('aria-controls','edgePanel');panel.setAttribute('aria-label','Main menu');
-tab.innerHTML='<i></i><b>DISCOVER</b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 2L5 8L11 14" stroke="white" stroke-width="2" fill="none"/></svg>';
+tab.innerHTML='<i></i><b>DISCOVER</b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3L3 8L8 13M15 3L10 8L15 13" stroke="white" stroke-width="2" fill="none"/></svg>';
 panel.innerHTML='<div class="panelTitle">Discover<button aria-label="Close menu">×</button></div>';
 Array.from(rail.children).forEach((el,i)=>{el.append(nav.children[i].textContent);el.style.setProperty('--hue',colours[i]);panel.append(el)});
 document.body.append(tab,panel,bar);const badges=["<svg aria-hidden=\"true\" viewBox=\"0 0 32 32\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"1.85\"><path d=\"M7 23V12L16 5 25 12V28H7Z M13 28V19H19V28\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\".12\"/><path d=\"M3 15L16 4 29 15 M21 7V4H25V10\" fill=\"#17344e\" stroke=\"var(--gold,#ffbd69)\"/><path d=\"M20 17Q21 10 29 12Q28 19 20 17\" fill=\"none\" stroke=\"var(--jade,#67efcb)\" stroke-width=\"2.3\"/></svg>", "<svg aria-hidden=\"true\" viewBox=\"0 0 32 32\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"1.85\"><path d=\"M12 4H20M14 4V13L5 26Q4 29 8 29H24Q28 29 27 26L18 13V4\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\".12\"/><path d=\"M9 21Q14 18 18 21T24 21L27 27H6Z\" fill=\"#17344e\" stroke=\"var(--gold,#ffbd69)\"/><path d=\"M21 13Q21 5 29 6Q29 14 21 13M12 24H13M18 26H19\" fill=\"none\" stroke=\"var(--jade,#67efcb)\" stroke-width=\"2.3\"/></svg>", "<svg aria-hidden=\"true\" viewBox=\"0 0 32 32\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"1.85\"><path d=\"M16 10Q11 5 3 6V25Q11 24 16 28Q21 24 29 25V6Q21 5 16 10V28\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\".12\"/><path d=\"M21 6V18L24 15 27 17V5Z\" fill=\"#17344e\" stroke=\"var(--gold,#ffbd69)\"/><path d=\"M7 12L12 13M7 16L12 17M7 20L12 21M20 21L25 20\" fill=\"none\" stroke=\"var(--jade,#67efcb)\" stroke-width=\"2.3\"/></svg>", "<svg aria-hidden=\"true\" viewBox=\"0 0 32 32\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"1.85\"><path d=\"M4 13H28V28H4ZM4 18L16 23 28 18\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\".12\"/><path d=\"M3 8L16 3 29 8 16 13Z M14 20H18V24H14Z\" fill=\"#17344e\" stroke=\"var(--gold,#ffbd69)\"/><path d=\"M26 9V16M10 11V15Q16 18 22 15V11\" fill=\"none\" stroke=\"var(--jade,#67efcb)\" stroke-width=\"2.3\"/></svg>", "<svg aria-hidden=\"true\" viewBox=\"0 0 32 32\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"1.85\"><path d=\"M25 14A11 11 0 1 1 17 6M4 17H24M14 6Q5 17 14 28Q21 22 19 16\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\".12\"/><path d=\"M17 11L29 3 26 16 22 12Z\" fill=\"#17344e\" stroke=\"var(--gold,#ffbd69)\"/><path d=\"M3 26Q14 24 26 7M7 10L16 12\" fill=\"none\" stroke=\"var(--jade,#67efcb)\" stroke-width=\"2.3\"/></svg>", "<svg aria-hidden=\"true\" viewBox=\"0 0 32 32\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"1.85\"><path d=\"M6 3H21L26 8V29H6ZM20 3V9H26M10 20H21M10 24H17\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\".12\"/><path d=\"M10 16Q13 11 17 16M11 10A2 2 0 1 0 15 10A2 2 0 1 0 11 10\" fill=\"#17344e\" stroke=\"var(--gold,#ffbd69)\"/><path d=\"M18 24L19 19 28 10 31 13 22 22Z\" fill=\"none\" stroke=\"var(--jade,#67efcb)\" stroke-width=\"2.3\"/></svg>", "<svg aria-hidden=\"true\" viewBox=\"0 0 32 32\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"1.85\"><path d=\"M25 18Q30 11 22 6C11 0 0 10 4 21Q8 30 17 28Q22 27 18 23Q16 19 25 18Z\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\".12\"/><path d=\"M13 21L26 4Q31 1 28 7L16 23Z\" fill=\"#17344e\" stroke=\"var(--gold,#ffbd69)\"/><path d=\"M9 12H10M14 8H15M8 18H9M16 23Q14 28 9 25Q12 19 16 23Z\" fill=\"none\" stroke=\"var(--jade,#67efcb)\" stroke-width=\"2.3\"/></svg>", "<svg aria-hidden=\"true\" viewBox=\"0 0 32 32\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"1.85\"><path d=\"M3 12L16 4 29 12V27H3ZM3 12L16 21 29 12M4 26L12 18M28 26L20 18\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\".12\"/><path d=\"M8 15V5H24V15L16 21Z\" fill=\"#17344e\" stroke=\"var(--gold,#ffbd69)\"/><path d=\"M12 10H20M12 14H17\" fill=\"none\" stroke=\"var(--jade,#67efcb)\" stroke-width=\"2.3\"/></svg>"];
 for(const group of [dock,panel,bar])group.querySelectorAll('a').forEach((a,i)=>{a.querySelector('svg').outerHTML=badges[group===bar?i*7:i]});
 tab.setAttribute('aria-label','Discover all pages');
 
+
+function hoverOpen(trigger,dialog){
+ let timer,armed=true;
+ const cancel=()=>clearTimeout(timer);
+ const inside=e=>{const r=trigger.getBoundingClientRect();return e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom};
+ document.addEventListener('pointermove',e=>{
+   if(e.pointerType!=='mouse')return;
+   if(!inside(e)){armed=true;return}
+   if(!armed||e.buttons||!trigger.contains(e.target)||!matchMedia('(min-width:761px)').matches)return;
+   armed=false;
+   timer=setTimeout(()=>{
+     if(trigger.matches(':hover')&&!document.querySelector('dialog[open]')&&innerWidth>760&&!document.hidden)trigger.click()
+   },240);
+ },{passive:true});
+ trigger.addEventListener('pointerleave',cancel);
+ trigger.addEventListener('pointerdown',cancel);
+ trigger.addEventListener('click',cancel);
+ window.addEventListener('blur',cancel);
+ dialog.addEventListener('close',()=>{armed=!trigger.matches(':hover')});
+}
+
+dock.querySelector('#core span')?.remove();let enteredOrbit=false;
+modal.addEventListener('close',()=>enteredOrbit=false);
+document.addEventListener('pointermove',e=>{
+ if(e.pointerType!=='mouse'||!modal.open||innerWidth<=760)return;
+ const r=dock.querySelector('.track ellipse:last-of-type').getBoundingClientRect();
+ const x=e.clientX,y=e.clientY,cx=r.left+r.width/2,cy=r.top+r.height/2;
+ const overLink=[...dock.querySelectorAll('a')].some(a=>{
+ const b=a.getBoundingClientRect();
+ return x>=b.left&&x<=b.right&&y>=b.top&&y<=b.bottom;
+ });
+ if(((x-cx)/(r.width/2+44))**2+((y-cy)/(r.height/2+44))**2<=1||overLink){enteredOrbit=true;return}
+ if(!enteredOrbit&&y<=r.top+16&&Math.abs(x-cx)<109)return;
+ modal.close();
+},{passive:true});
+document.documentElement.addEventListener('pointerleave',e=>{
+ if(e.pointerType==='mouse'&&modal.open&&innerWidth>760)modal.close()
+});
+hoverOpen(entry,modal);hoverOpen(tab,panel);
+
+document.addEventListener('pointermove',ev=>{
+ if(!panel.open||ev.pointerType!=='mouse'||innerWidth<=760)return;
+ const r=panel.getBoundingClientRect();
+ const left=document.documentElement.clientWidth-panel.offsetWidth;
+ if(ev.clientX<left||ev.clientY<r.top||ev.clientY>=r.bottom)panel.close();
+},{passive:true});
+document.documentElement.addEventListener('pointerleave',ev=>{
+ if(panel.open&&ev.pointerType==='mouse'&&innerWidth>760)panel.close();
+});
 tab.onclick=()=>panel.showModal();panel.querySelector('button').onclick=()=>panel.close();
 panel.onclick=e=>{if(e.target.closest('a')||e.clientX<panel.getBoundingClientRect().left)panel.close()};
 matchMedia('(max-width:760px)').addEventListener('change',()=>panel.close());
