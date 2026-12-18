@@ -18,21 +18,36 @@ label{display:block;font-size:14px;margin:10px 0}input,select,textarea{display:b
 #note{margin:4px 22px 13px;color:#ffdf97;font-size:14px}#note:empty{margin:0 0 8px}
 @media(max-width:800px){#launch{bottom:calc(96px + env(safe-area-inset-bottom));left:8px;font-size:13px;padding:6px 11px 6px 6px}#launch.compact:not(:focus-visible){font-size:0;gap:0;padding:7px;left:2px}#launch i{width:27px;height:27px}section{padding:15px}#grid button{font-size:13px;padding:10px 6px}dialog{max-height:95dvh}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+#launch{background:linear-gradient(112deg,#09213e 8%,#00645e);border:1.5px solid #65eed2;box-shadow:0 6px 18px #011b3540,0 0 0 3px #79efd338;gap:11px;padding:7px 17px 7px 7px;font:700 16px/1.2 Arial,sans-serif;transition:transform .24s,box-shadow .24s;isolation:isolate;overflow:hidden}
+#launch i{width:39px;height:39px;color:#0b2943;background:linear-gradient(125deg,#fff1ad,#ffbc52);animation:none}
+#launch .up{color:#8cffdb;transition:translate .25s}#launch:hover .up{translate:2px -2px}
+#launch:hover{box-shadow:0 8px 26px #00454755,0 0 0 4px #72edd358}
+#launch:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(112deg,transparent 37%,#ffffff38,transparent 63%);animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%,68%{transform:translateX(-110%)}95%,100%{transform:translateX(110%)}}
+#launch circle{animation:bounce 3.8s ease-in-out infinite}#launch circle:nth-child(2){animation-delay:.15s}#launch circle:nth-child(3){animation-delay:.3s}
+@keyframes bounce{0%,14%,100%{transform:translateY(0)}7%{transform:translateY(-3px)}}
+@media(max-width:800px){#launch,#launch.compact:not(:focus-visible){font-size:14px;left:10px;gap:8px;padding:5px 13px 5px 5px}#launch i{width:33px;height:33px}#launch .up{display:none}#launch.compact:not(:focus-visible) span{font-size:0}#launch.compact:not(:focus-visible) span:after{content:"Feedback";font-size:13px}}
+@media(prefers-reduced-motion:reduce){#launch:after,#launch circle{animation:none}}
+#receipt:not(:empty){border-radius:14px;padding:13px;background:#103248;color:#ffdd93;margin:10px 0}
+#receipt.sent:not(:empty){background:#123d42;color:#8cffdb;animation:arrive .4s ease-out}
+#receipt.sent:before{content:'✓';margin-right:9px;display:inline-grid;place-items:center;background:#87f4d0;color:#07253b;border-radius:50%;width:26px;height:26px;animation:arrive .55s ease-out}
+@keyframes arrive{from{opacity:0;transform:translateY(7px) scale(.92)}}
+@media(prefers-reduced-motion:reduce){#receipt.sent,#receipt.sent:before{animation:none}}
 </style>
-<button id="launch" aria-label="Leave a Spark" aria-haspopup="dialog"><i>✦</i>Leave a Spark</button>
-<dialog aria-labelledby="heading"><header><h2 id="heading"><span>✦</span> Leave a Spark</h2><button id="x" aria-label="Close">×</button></header>
-<nav><button>React</button><button>Visitor globe</button><button>Smart inbox</button></nav>
+<button id="launch" aria-label="Give feedback" aria-haspopup="dialog"><i aria-hidden="true"><svg width="26" height="26" viewBox="0 0 32 32" fill="none"><path d="M6 22C1 17 2 6 13 5H19C31 6 32 23 19 24H13L6 29Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><g fill="currentColor"><circle cx="10" cy="15" r="1.8"/><circle cx="16" cy="15" r="1.8"/><circle cx="22" cy="15" r="1.8"/></g></svg></i><span>Give feedback</span><svg class="up" aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 16L16 4M5 4H16V15"/></svg></button>
+<dialog aria-labelledby="heading"><header><h2 id="heading"><span>✦</span> Give feedback</h2><button id="x" aria-label="Close">×</button></header>
+<nav><button>React</button><button>Visitor globe</button><button>Message me</button></nav>
 <section><h3>What stayed with you?</h3><p id="context"></p><div id="grid">${kinds.map((k,i)=>'<button aria-pressed="false"><i>'+['✧','☼','✓','◎'][i]+'</i>'+k+'<b></b></button>').join('')}</div>
 <label>Where are you visiting from? · Optional<select id="country"><option value="">Keep my location private</option>${Object.keys(geo).sort((a,b)=>geo[a][0].localeCompare(geo[b][0])).map(k=>'<option value="'+k+'">'+geo[k][0]+'</option>').join('')}</select></label>
 <small>Only your reaction, page and chosen country are public. No GPS or IP lookup.</small>
-<button class="action" id="send">Share reaction ✦</button><button class="link" id="suggest">Suggest an improvement →</button></section>
+<button class="action" id="send">Share reaction</button><button class="link" id="suggest">Suggest an improvement →</button></section>
 <section hidden><h3 id="total"></h3><small>Reactions with a shared country · Not a visitor tracker</small><canvas width="760" height="440" aria-label="Globe of shared reactions"></canvas><p>Drag to rotate or choose a country below.</p><div id="list"></div></section>
-<section hidden><h3>Write to Mustakim</h3><form><label>Topic<select name="topic">${topics.map(x=>'<option>'+x+'</option>').join('')}</select></label><label>Name · Optional<input name="name" maxlength="80"></label><label>Email for a reply<input name="email" type="email" maxlength="160"></label><label><span id="prompt"></span><textarea name="message" maxlength="1500" required></textarea></label><small>Private message · Never displayed on the globe.</small><button class="action" id="mail"></button></form></section>
+<section hidden><h3>Write to Mustakim</h3><form><label>Topic<select name="topic">${topics.map(x=>'<option>'+x+'</option>').join('')}</select></label><label>Name · Optional<input name="name" maxlength="80"></label><label>Email for a reply<input name="email" type="email" maxlength="160"></label><label><span id="prompt"></span><textarea name="message" maxlength="1500" required></textarea></label><small>Your message and contact details go to Mustakim via Firebase and Formspree. They are not shown on the globe.</small><button class="action" id="mail"></button><div id="receipt" role="status" aria-live="polite"></div></form></section>
 <div id="note" role="status"></div><div id="mode"></div></dialog>`;
 const shrink=()=>$('#launch').classList.toggle('compact',scrollY>35);addEventListener('scroll',shrink,{passive:true});shrink();const modal=$('dialog'),note=$('#note'),country=$('#country'),form=$('form'),tabs=all('nav button'),buttons=all('#grid button'),ctx=$('canvas').getContext('2d');
 let selected=-1,db,auth,api,user,stop,ready=false,rows=[],counts={},tab=0,lon=48,lat=32,hold=0,frame,prev=0;
 const sample=['BD','BE','BD','IN','DE','NL','ES','BE','US','BR','JP','GB','AU','CA','EG','BE'].map((country,i)=>({country,choice:i%4,page}));
-const mode=$('#mode');mode.textContent=demo?'Interactive demo · Sample counts. No messages leave this page.':live?'Public reactions · Private messages via Firebase':'Offline preview · Reactions stay on this device. Messages open your email app.';
+const mode=$('#mode');mode.textContent=demo?'Interactive demo · Sample counts. No messages leave this page.':live?'Connecting to Firebase…':'Offline preview · Reactions stay on this device. Messages open your email app.';
 $('#context').textContent='Choose one reaction for '+(page==='index'?'Home':page==='studio'?'Brush & Graphite':page==='journey'?'Across Borders':page[0].toUpperCase()+page.slice(1))+'.';
 function select(i){selected=i;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i))}
 buttons.forEach((b,i)=>b.onclick=()=>select(i));
@@ -58,7 +73,7 @@ tabs.forEach((b,i)=>b.onclick=()=>show(i));$('#x').onclick=()=>modal.close();mod
 const topic=form.elements.topic;topic.onchange=()=>{$('#prompt').textContent=fields[topic.selectedIndex];form.elements.email.required=[1,2].includes(topic.selectedIndex);form.elements.email.placeholder=form.elements.email.required?'Required':'Optional'};topic.onchange();
 $('#suggest').onclick=()=>{topic.selectedIndex=4;topic.onchange();show(2)};
 const storageKey=demo?'mm-demo-v1':'mm-feedback-v1';let memory={};function local(){try{memory=JSON.parse(localStorage.getItem(storageKey)||'{}')}catch{} rows=[...(demo?sample:[]),...Object.values(memory)];update();if(memory[key]){select(memory[key].choice);country.value=memory[key].country}}
-async function connect(){
+let connection;async function connect(){
  if(!live){local();ready=true;return}
  try{
  const lib='https://www.gstatic.com/firebasejs/13.5.1/firebase-';
@@ -66,11 +81,11 @@ async function connect(){
  if(!db){const project=app.initializeApp(config,'sparks');api=F;db=F.getFirestore(project);auth=A.getAuth(project)}
  await auth.authStateReady();user=auth.currentUser||(await A.signInAnonymously(auth)).user;
  if(!modal.open)return;
- stop=F.onSnapshot(F.collection(db,'sparks'),snap=>{rows=snap.docs.map(d=>d.data());let mine=snap.docs.find(d=>d.id===user.uid+'_'+page)?.data();if(mine){select(mine.choice);country.value=mine.country}update();ready=true},fail);
+ stop=F.onSnapshot(F.collection(db,'sparks'),{includeMetadataChanges:true},snap=>{mode.textContent=snap.metadata.fromCache?'Showing cached reactions':'Connected · Public reactions and private messages';rows=snap.docs.map(d=>d.data());let mine=snap.docs.find(d=>d.id===user.uid+'_'+page)?.data();if(mine){select(mine.choice);country.value=mine.country}update();ready=true},fail);
  }catch{fail()}
 }
-function fail(){ready=false;mode.textContent='Service unavailable. Try again or email mustakim.mamun@kuleuven.be.'}
-$('#launch').onclick=()=>{modal.showModal();show(0);connect()};
+function fail(){ready=false;mode.textContent='Reactions unavailable. You can still use Message me.'}
+$('#launch').onclick=()=>{modal.showModal();show(0);connection=connect()};
 $('#send').onclick=async e=>{
  if(selected<0){note.textContent='Choose a reaction first.';return}
  if(!ready){note.textContent='Not connected yet. Please try again.';return}
@@ -85,7 +100,44 @@ $('#mail').textContent=demo?'Preview sending →':live?'Send private message →
 form.onsubmit=async e=>{e.preventDefault();let data=Object.fromEntries(new FormData(form));if(!data.message.trim()){note.textContent='Please type a message.';return}
  if(demo){note.textContent='Demo complete · No message was sent.';return}
  if(!live){location.href='mailto:mustakim.mamun@kuleuven.be?subject='+encodeURIComponent(data.topic+' · '+page)+'&body='+encodeURIComponent(data.message+'\n'+data.name+'\n'+data.email);note.textContent='Send the draft in your email app. If it did not open, email mustakim.mamun@kuleuven.be.';return}
- if(!user){note.textContent='Connection unavailable. Try again.';return}
- $('#mail').disabled=true;try{await api.addDoc(api.collection(db,'inbox'),{...data,page,created:api.serverTimestamp()});form.reset();topic.onchange();note.textContent='Message delivered to Mustakim’s private inbox.'}catch{note.textContent='Not sent. Please retry.'}finally{$('#mail').disabled=false}
+ const send=$('#mail'),receipt=$('#receipt');
+ if(send.disabled)return;
+ data.message=data.message.trim();
+ const payload=new FormData(form);
+ payload.set('message',data.message);
+ if(!data.email)payload.delete('email');
+ payload.set('page',page);
+ payload.set('subject','Mustakim Mamun | '+data.topic+' | '+page);
+ let controls=[...form.elements];
+ controls.forEach(el=>el.disabled=true);
+ receipt.className='';receipt.textContent='Sending your message…';note.textContent='';send.textContent='Sending…';
+ async function notify(){
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),14500);
+  try{
+   const res=await fetch('https://formspree.io/f/mjyrerjj',{method:'POST',headers:{Accept:'application/json'},body:payload,signal:controller.signal});
+   if(!res.ok)return false;
+   const body=await res.json();
+   return body.ok!==false&&!body.errors?.length&&!body.error;
+  }finally{clearTimeout(timer)}
+ }
+ async function storeMessage(){
+  if(!user)await connection;
+  if(!user)return false;
+  await api.addDoc(api.collection(db,'inbox'),{...data,page,created:api.serverTimestamp()});
+  return true;
+ }
+ function bounded(p){let timer;return Promise.race([p.catch(()=>false),new Promise(resolve=>{timer=setTimeout(()=>resolve(false),15000)})]).finally(()=>clearTimeout(timer))}
+ try{
+  const [stored,accepted]=await Promise.all([bounded(storeMessage()),bounded(notify())]);
+  if(stored||accepted){
+   receipt.className='sent';
+   receipt.textContent=stored&&accepted?'Thank you! Your message has been received.':stored?'Saved in Mustakim’s inbox. Email notification unconfirmed. No need to resend.':'Formspree received your message. Database copy unconfirmed. No need to resend.';
+   form.reset();topic.onchange();
+  }else receipt.textContent='Delivery unconfirmed. Your draft is still here. Check your connection or email mustakim.mamun@kuleuven.be.';
+ }finally{
+  controls.forEach(el=>el.disabled=false);send.textContent='Send private message →';
+  if(modal.open&&tab===2)receipt.scrollIntoView({block:'nearest'});
+ }
 };
+form.oninput=()=>{$('#receipt').textContent='';$('#receipt').className=''};
 })();
