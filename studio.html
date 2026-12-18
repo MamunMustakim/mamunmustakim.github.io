@@ -343,10 +343,10 @@ body .social header#intro p.position{max-width:780px}
 .uiGlyph{width:21px;height:21px;flex:none;stroke:currentColor;fill:none;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;transition:transform .28s}
 body .cvPair .pill,body .social header#intro .actions button,.actionKey{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 16px/1.3 Manrope,Arial;min-height:48px;padding:12px 18px;border-radius:13px;border:1px solid #a9c8c8;box-shadow:0 3px 0 #10334519;transition:transform .22s,box-shadow .22s,background-color .22s}
 body .cvPair .viewResume,body .social header#intro .actions .viewResume{background:#fff;color:#005b54;border-color:#80bcad}
-body .cvPair a[download],body .social header#intro .actions #getCV{color:white;background:linear-gradient(112deg,#0b2848,#064e66);border-color:#103d58}
-.cvPair a[download]:after{content:'PDF · 3 pages';font-size:13px;color:#b5fdeb;padding-left:12px;border-left:1px solid #ffffff50}
+
+
 body .cvPair .pill:hover,body .social header#intro .actions button:hover{transform:translateY(-3px);box-shadow:0 7px 16px #0e484426}
-.viewResume:hover svg{transform:scale(1.14)}#getCV:hover svg,a[download]:hover svg{animation:land .65s ease-in-out}
+.viewResume:hover svg{transform:scale(1.14)}
 @keyframes land{40%{transform:translateY(4px)}70%{transform:translateY(-2px)}}
 #careerSwitch,.curate>div,.filters,.dcTabs{display:flex;position:relative;isolation:isolate;width:fit-content;max-width:100%;padding:5px;gap:3px;border-radius:16px;background:#ffffffa8;border:1px solid #648a9e3b;box-shadow:inset 0 1px 3px #072f4310;flex-wrap:wrap}
 .dark :is(#careerSwitch,.curate>div,.filters,.dcTabs){background:#071d30}
@@ -374,7 +374,7 @@ body .uiPress:focus-visible{outline:3px solid #ed9743;outline-offset:3px}
 #careerSwitch button:last-of-type{flex:1.45}
 .cvPair{display:grid;grid-template-columns:1fr 1.3fr;width:100%;gap:8px}
 body .cvPair .pill,body .social header#intro .actions button{font-size:15px;padding:11px 9px;gap:7px}
-.cvPair a[download]:after{display:none}.uiGlyph{width:19px;height:19px}
+.uiGlyph{width:19px;height:19px}
 #paperTools button,#places button{padding:9px 11px;font-size:15px}
 .social #intro .actions{gap:9px}
 }
@@ -854,7 +854,7 @@ html:not(.still) #barV.combo button:after{animation:mobRight 1.6s ease-in-out in
 #barV.combo button:before{left:-22px}
 #barV.combo button:after{right:-22px}
 html{scroll-padding-top:100px}
-}</style><nav id=top><a href=index.html aria-label="Mustakim Mamun home"><svg width="68" height="44" viewBox="0 0 68 44"><path d="M4 38V7L18 26 32 7V38M36 38V7L50 26 64 7V38" stroke="currentColor" fill="none" stroke-width="6"/><circle cx="34" cy="37" r="5" fill="#00b388"/></svg></a><div class=links id=pages><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="experience.html">Experience</a><a href="journey.html">Across Borders</a><a href="cv.html">CV</a><a href="studio.html" aria-current="page">Brush & Graphite</a><a href="contact.html">Contact</a></div><button id=toggle aria-controls=pages aria-expanded=false>☰ Menu</button><button id=theme class=pill>☾ Dark</button><button id=motion aria-label="Pause motion" title="Pause motion">Ⅱ</button><div id=progress></div></nav><section id=studio><small>Mustakim Mamun　 /　 Personal collection</small><div class=row><h2>Colour <i>&amp; graphite</i></h2><div class=filters><button class=pill onclick="filterArt(0)">All · 9</button><button class=pill onclick="filterArt(1)">Colour</button><button class=pill onclick="filterArt(2)">Pencil</button></div></div><div class=curate><div><button id=deckMode aria-pressed=true>Exhibition</button><button id=wallMode aria-pressed=false>Gallery wall</button><button id=singleMode aria-pressed=false>Single work</button></div><button id=wallPlay>▷ Play slideshow</button></div><div id=exhibit><div class=artWash></div><div class=deck tabindex=0 role=group aria-label="Artwork carousel. Use left and right arrows to browse."></div><div class=artCaption><button id=priorPiece aria-label="Previous artwork">←</button><div aria-live=polite><small id=pieceNo></small><h3 id=pieceName></h3></div><button id=nextPiece aria-label="Next artwork">→</button></div><div class=filmStrip></div><div class=viewHint>Choose a work to bring it forward · Select the centre image to enlarge</div></div><div id=artWall hidden></div><div class=salon hidden><button id=canvasView aria-label="Enlarge selected artwork"><img id=canvasPic alt=""><span>Full view ⤢</span></button><div class=artDesk><small id=workCount></small><h3 id=workTitle aria-live=polite></h3><div class=artControls><button id=leftArt aria-label="Previous artwork">←</button><button id=rightArt aria-label="Next artwork">→</button><button id=artStart>Play slideshow</button></div><div class=gallery></div></div></div></section><dialog><div class=row><span></span><button aria-label="Close" onclick="box.close()">×</button></div><img alt=""><div class=row><button aria-label="Previous" onclick="move(-1)">←</button><small></small><button aria-label="Next" onclick="move(1)">→</button></div></dialog><div class=endcap><a href="index.html">Mustakim Mamun</a><a href="contact.html">Contact →</a></div><script>const by=id=>document.getElementById(id);
+}</style><style>#cvSheet{-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}body .social header#intro .actions .viewResume,body .cvPair .viewResume{grid-column:1/-1;background:linear-gradient(112deg,#0b2848,#00685f);color:#fff;border-color:#103d58}</style><nav id=top><a href=index.html aria-label="Mustakim Mamun home"><svg width="68" height="44" viewBox="0 0 68 44"><path d="M4 38V7L18 26 32 7V38M36 38V7L50 26 64 7V38" stroke="currentColor" fill="none" stroke-width="6"/><circle cx="34" cy="37" r="5" fill="#00b388"/></svg></a><div class=links id=pages><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="experience.html">Experience</a><a href="journey.html">Across Borders</a><a href="cv.html">CV</a><a href="studio.html" aria-current="page">Brush & Graphite</a><a href="contact.html">Contact</a></div><button id=toggle aria-controls=pages aria-expanded=false>☰ Menu</button><button id=theme class=pill>☾ Dark</button><button id=motion aria-label="Pause motion" title="Pause motion">Ⅱ</button><div id=progress></div></nav><section id=studio><small>Mustakim Mamun　 /　 Personal collection</small><div class=row><h2>Colour <i>&amp; graphite</i></h2><div class=filters><button class=pill onclick="filterArt(0)">All · 9</button><button class=pill onclick="filterArt(1)">Colour</button><button class=pill onclick="filterArt(2)">Pencil</button></div></div><div class=curate><div><button id=deckMode aria-pressed=true>Exhibition</button><button id=wallMode aria-pressed=false>Gallery wall</button><button id=singleMode aria-pressed=false>Single work</button></div><button id=wallPlay>▷ Play slideshow</button></div><div id=exhibit><div class=artWash></div><div class=deck tabindex=0 role=group aria-label="Artwork carousel. Use left and right arrows to browse."></div><div class=artCaption><button id=priorPiece aria-label="Previous artwork">←</button><div aria-live=polite><small id=pieceNo></small><h3 id=pieceName></h3></div><button id=nextPiece aria-label="Next artwork">→</button></div><div class=filmStrip></div><div class=viewHint>Choose a work to bring it forward · Select the centre image to enlarge</div></div><div id=artWall hidden></div><div class=salon hidden><button id=canvasView aria-label="Enlarge selected artwork"><img id=canvasPic alt=""><span>Full view ⤢</span></button><div class=artDesk><small id=workCount></small><h3 id=workTitle aria-live=polite></h3><div class=artControls><button id=leftArt aria-label="Previous artwork">←</button><button id=rightArt aria-label="Next artwork">→</button><button id=artStart>Play slideshow</button></div><div class=gallery></div></div></div></section><dialog><div class=row><span></span><button aria-label="Close" onclick="box.close()">×</button></div><img alt=""><div class=row><button aria-label="Previous" onclick="move(-1)">←</button><small></small><button aria-label="Next" onclick="move(1)">→</button></div></dialog><div class=endcap><a href="index.html">Mustakim Mamun</a><a href="contact.html">Contact →</a></div><script>const by=id=>document.getElementById(id);
 function themeMode(v){document.body.classList.toggle('dark',v);by('theme').textContent=v?'☀ Light':'☾ Dark';try{localStorage.setItem('mmTheme',v?'dark':'light')}catch{}}
 by('theme').onclick=()=>themeMode(!document.body.classList.contains('dark'));try{themeMode(localStorage.getItem('mmTheme')==='dark')}catch{}
 const root=document.documentElement,motion=by('motion');
@@ -875,7 +875,6 @@ toggle.onclick=()=>menu(!links.classList.contains('open'));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
 document.addEventListener('click',e=>{if(!by('top').contains(e.target))menu(false)});
 document.querySelectorAll('.viewResume').forEach(b=>b.onclick=()=>location.href='cv.html');
-if(by('getCV'))by('getCV').onclick=()=>{let a=document.createElement('a');a.href='Mustakim_Mamun_CV.pdf';a.download='Mustakim_Mamun_CV.pdf';a.click()};
 const folds=[...document.querySelectorAll('.fold')],roles=folds;
 function updateRoles(){if(!by("expandRoles"))return;by('expandRoles').textContent=roles.every(d=>d.open&&!d.closing)?'Collapse both':'Expand both'}
 function unfold(d,want){
@@ -977,7 +976,7 @@ bars:'M3 20H21M6 16V10M12 16V4M18 16V7',
 micro:'M4 5Q8 1 12 6L19 14Q23 19 18 21Q15 23 11 18L4 10Q2 7 4 5ZM8 8H9M13 14H14M16 17H17M17 3V6M20 9H22M4 16L2 18',
 net:'M12 7V12L5 16M12 12L19 16M15 4A3 3 0 1 1 9 4A3 3 0 1 1 15 4M8 19A3 3 0 1 1 2 19A3 3 0 1 1 8 19M22 19A3 3 0 1 1 16 19A3 3 0 1 1 22 19'};
 function addMark(el,k){el.insertAdjacentHTML('afterbegin','<svg aria-hidden="true" class="uiGlyph" viewBox="0 0 24 24"><path d="'+marks[k]+'"/></svg>')}
-document.querySelectorAll('.viewResume').forEach(el=>addMark(el,'eye'));document.querySelectorAll('#getCV,a[download],#cvSave').forEach(el=>addMark(el,'down'));
+document.querySelectorAll('.viewResume').forEach(el=>addMark(el,'eye'));
 const slideGroups=[['#careerSwitch',['grid','case','grad']],['.dcTabs',['leaf','micro','net']],['.filters',['grid','brush','pencil']],['.curate>div',['fan','grid','frame']]];
 for(const [sel,keys] of slideGroups){
  const bar=document.querySelector(sel);if(!bar)continue;const btns=[...bar.querySelectorAll('button')],ink=document.createElement('span');
@@ -1091,7 +1090,7 @@ modal.querySelector('button').onclick=()=>modal.close();
 dock.onclick=e=>{if(e.target.closest('a'))modal.close()};
 matchMedia('(max-width:760px)').addEventListener('change',()=>modal.close())
 
-})()</script><script src="spark-config.js"></script><script src="spark.js"></script></html>
+})()</script><script src="spark-config.js"></script><script src="visitor-actions-v3.js"></script></html>
 
 <!-- Map data: Natural Earth, public domain.
 Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
